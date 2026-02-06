@@ -1,0 +1,16 @@
+.gradle
+build
+target
+bin
+.settings
+.project
+.classpath
+.kotlin
+.vscode
+.idea/
+*.iml
+*.iws
+*.log
+.DS_Store
+Thumbs.db
+
